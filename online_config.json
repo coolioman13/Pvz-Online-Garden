@@ -1,10 +1,10 @@
 {
-  "api_url": "",
-  "ws_url": "",
-  "web_data_url": "web_data",
+  "api_url": "https://onrender.com",
+  "ws_url": "wss://://onrender.com",
+  "web_data_url": "./web_data",
   "public_mqtt_brokers": [
     "wss://broker.emqx.io:8084/mqtt",
-    "wss://broker.hivemq.com:8884/mqtt"
+    "wss://://hivemq.com"
   ],
   "game_name": "Plants vs. Zombies: The Online Garden",
   "version": "1.0.0 Remaster"
