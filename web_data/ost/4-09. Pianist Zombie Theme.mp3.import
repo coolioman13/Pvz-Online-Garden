@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://nlhr4gpepe4"
+path="res://.godot/imported/4-09. Pianist Zombie Theme.mp3-29c5389d6ff0fab090b60d706566c449.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/4-09. Pianist Zombie Theme.mp3"
+dest_files=["res://.godot/imported/4-09. Pianist Zombie Theme.mp3-29c5389d6ff0fab090b60d706566c449.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

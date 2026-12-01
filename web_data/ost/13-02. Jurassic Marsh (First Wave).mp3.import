@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://1vxcu3n3cg30"
+path="res://.godot/imported/13-02. Jurassic Marsh (First Wave).mp3-6c530608e8cdbc0972ec6ea5d18a20e8.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/13-02. Jurassic Marsh (First Wave).mp3"
+dest_files=["res://.godot/imported/13-02. Jurassic Marsh (First Wave).mp3-6c530608e8cdbc0972ec6ea5d18a20e8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

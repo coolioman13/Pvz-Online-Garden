@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dmk5umgdwve7b"
+path="res://.godot/imported/9-06. Frostbite Caves (Victory!).mp3-f684d6edd4a558fd434ee154de78fcf9.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/9-06. Frostbite Caves (Victory!).mp3"
+dest_files=["res://.godot/imported/9-06. Frostbite Caves (Victory!).mp3-f684d6edd4a558fd434ee154de78fcf9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

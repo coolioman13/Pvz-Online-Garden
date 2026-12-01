@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dm4evwlmiiyqe"
+path="res://.godot/imported/3-10. Pirate Seas (Demonstration Minigame).mp3-4f627efce24a07f84b5e0a4da58336b1.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/3-10. Pirate Seas (Demonstration Minigame).mp3"
+dest_files=["res://.godot/imported/3-10. Pirate Seas (Demonstration Minigame).mp3-4f627efce24a07f84b5e0a4da58336b1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

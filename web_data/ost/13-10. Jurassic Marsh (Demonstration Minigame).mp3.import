@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://7qrj4dm642kp"
+path="res://.godot/imported/13-10. Jurassic Marsh (Demonstration Minigame).mp3-5a9967f2f35ab374c1464e5d1a3267da.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/13-10. Jurassic Marsh (Demonstration Minigame).mp3"
+dest_files=["res://.godot/imported/13-10. Jurassic Marsh (Demonstration Minigame).mp3-5a9967f2f35ab374c1464e5d1a3267da.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

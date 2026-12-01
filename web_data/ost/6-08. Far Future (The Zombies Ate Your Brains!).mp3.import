@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bpvq5xmgk08lv"
+path="res://.godot/imported/6-08. Far Future (The Zombies Ate Your Brains!).mp3-b6230de95090a132febc898cbc634353.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/6-08. Far Future (The Zombies Ate Your Brains!).mp3"
+dest_files=["res://.godot/imported/6-08. Far Future (The Zombies Ate Your Brains!).mp3-b6230de95090a132febc898cbc634353.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ce6hn67aqklot"
+path="res://.godot/imported/14-01. Modern Day (Choose Your Seeds).mp3-42f0734a6da0c31d27a462653a734153.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/14-01. Modern Day (Choose Your Seeds).mp3"
+dest_files=["res://.godot/imported/14-01. Modern Day (Choose Your Seeds).mp3-42f0734a6da0c31d27a462653a734153.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

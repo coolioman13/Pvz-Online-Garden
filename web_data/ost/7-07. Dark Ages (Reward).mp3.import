@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c1ov046t11wx1"
+path="res://.godot/imported/7-07. Dark Ages (Reward).mp3-5c08b2be9cfdcb360917b75a7f956440.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/7-07. Dark Ages (Reward).mp3"
+dest_files=["res://.godot/imported/7-07. Dark Ages (Reward).mp3-5c08b2be9cfdcb360917b75a7f956440.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

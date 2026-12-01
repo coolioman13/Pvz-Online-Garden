@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://gcai6cvuqchr"
+path="res://.godot/imported/6-11. Far Future (Demonstration Minigame).mp3-b025da7d0798cb9e4629b59524ae745c.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/6-11. Far Future (Demonstration Minigame).mp3"
+dest_files=["res://.godot/imported/6-11. Far Future (Demonstration Minigame).mp3-b025da7d0798cb9e4629b59524ae745c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

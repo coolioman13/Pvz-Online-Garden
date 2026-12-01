@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c1flltmh3v7k8"
+path="res://.godot/imported/7-05. Dark Ages (Final Wave).mp3-7ce635ae48c0e6093b710344dfbe8dfd.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/7-05. Dark Ages (Final Wave).mp3"
+dest_files=["res://.godot/imported/7-05. Dark Ages (Final Wave).mp3-7ce635ae48c0e6093b710344dfbe8dfd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

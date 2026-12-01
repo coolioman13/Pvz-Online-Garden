@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://habpvhy6im2y"
+path="res://.godot/imported/9-10. Frostbite Caves (Demonstration Minigame).mp3-980b0207ded8ddab1b10fb731327f24b.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/9-10. Frostbite Caves (Demonstration Minigame).mp3"
+dest_files=["res://.godot/imported/9-10. Frostbite Caves (Demonstration Minigame).mp3-980b0207ded8ddab1b10fb731327f24b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

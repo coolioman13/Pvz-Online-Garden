@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dmmcsa3i10fqr"
+path="res://.godot/imported/15-02. Steam Ages (Choose Your Seeds).mp3-5de17c3f6b41dad1093c7e387b29b219.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/15-02. Steam Ages (Choose Your Seeds).mp3"
+dest_files=["res://.godot/imported/15-02. Steam Ages (Choose Your Seeds).mp3-5de17c3f6b41dad1093c7e387b29b219.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

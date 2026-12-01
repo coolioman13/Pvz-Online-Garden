@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dm75bk8s13a5p"
+path="res://.godot/imported/8-05. Big Wave Beach (Final Wave).mp3-0bfd8a3436f18a59de4b822e1140cc43.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/8-05. Big Wave Beach (Final Wave).mp3"
+dest_files=["res://.godot/imported/8-05. Big Wave Beach (Final Wave).mp3-0bfd8a3436f18a59de4b822e1140cc43.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

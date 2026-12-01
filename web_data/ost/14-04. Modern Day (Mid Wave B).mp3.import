@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cf532p0f5dfqp"
+path="res://.godot/imported/14-04. Modern Day (Mid Wave B).mp3-1c882ff2241ee0e680352a85d428b9c3.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/14-04. Modern Day (Mid Wave B).mp3"
+dest_files=["res://.godot/imported/14-04. Modern Day (Mid Wave B).mp3-1c882ff2241ee0e680352a85d428b9c3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

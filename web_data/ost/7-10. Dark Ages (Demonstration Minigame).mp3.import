@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://duq8fn0nskhhj"
+path="res://.godot/imported/7-10. Dark Ages (Demonstration Minigame).mp3-db20927c29b4ad9894db629dd26a4824.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/7-10. Dark Ages (Demonstration Minigame).mp3"
+dest_files=["res://.godot/imported/7-10. Dark Ages (Demonstration Minigame).mp3-db20927c29b4ad9894db629dd26a4824.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

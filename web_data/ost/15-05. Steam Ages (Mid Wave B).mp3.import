@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://r22gnessfhbs"
+path="res://.godot/imported/15-05. Steam Ages (Mid Wave B).mp3-da52f1024bfed58e5afc9dd5baeeebdf.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/15-05. Steam Ages (Mid Wave B).mp3"
+dest_files=["res://.godot/imported/15-05. Steam Ages (Mid Wave B).mp3-da52f1024bfed58e5afc9dd5baeeebdf.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ceaqtcgkjnkot"
+path="res://.godot/imported/2-02. Ancient Egypt (First Wave).mp3-37eec102c77b96e38b2d2f28a0c050dd.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/2-02. Ancient Egypt (First Wave).mp3"
+dest_files=["res://.godot/imported/2-02. Ancient Egypt (First Wave).mp3-37eec102c77b96e38b2d2f28a0c050dd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

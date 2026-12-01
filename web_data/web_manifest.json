@@ -1,0 +1,30 @@
+{
+  "v": 1,
+  "obb_res": 1536,
+  "obb_boot_pools": [
+    459,
+    1601,
+    390
+  ],
+  "cn_archives": {
+    "kongfu.rsb.smf": "kongfu",
+    "lostcity.rsb.smf": "lostcity",
+    "plant1.rsb.smf": "plant1",
+    "plant2.rsb.smf": "plant2",
+    "plant3.rsb.smf": "plant3",
+    "skycity.rsb.smf": "skycity",
+    "steam.rsb.smf": "steam",
+    "uiactive.rsb.smf": "uiactive",
+    "uiactive2.rsb.smf": "uiactive2",
+    "uiactive3.rsb.smf": "uiactive3",
+    "uicommon.rsb.smf": "uicommon",
+    "zombie1.rsb.smf": "zombie1",
+    "zombie2.rsb.smf": "zombie2",
+    "zombie3.rsb.smf": "zombie3"
+  },
+  "sizes": {
+    "obb_bytes": 323797299,
+    "cn_bytes": 202379293,
+    "ost_bytes": 262559100
+  }
+}

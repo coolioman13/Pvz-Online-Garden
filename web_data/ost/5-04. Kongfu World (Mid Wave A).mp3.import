@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dyke7nycri50i"
+path="res://.godot/imported/5-04. Kongfu World (Mid Wave A).mp3-c477cc86ea1d1dac5d0c2ce96dce4727.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/5-04. Kongfu World (Mid Wave A).mp3"
+dest_files=["res://.godot/imported/5-04. Kongfu World (Mid Wave A).mp3-c477cc86ea1d1dac5d0c2ce96dce4727.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

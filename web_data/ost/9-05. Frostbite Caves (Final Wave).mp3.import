@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dx14vcvuxwdnt"
+path="res://.godot/imported/9-05. Frostbite Caves (Final Wave).mp3-ac56253baf86ed3232228120db5f8671.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/9-05. Frostbite Caves (Final Wave).mp3"
+dest_files=["res://.godot/imported/9-05. Frostbite Caves (Final Wave).mp3-ac56253baf86ed3232228120db5f8671.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

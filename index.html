@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+		<title>Plants vs. Zombies: The Online Garden</title>
+		<link rel="icon" type="image/png" href="favicon.png">
+		<style>
+html, body {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	width: 100%;
+	height: 100%;
+	background: #02121e;
+	color: #ffffff;
+	overflow: hidden;
+	touch-action: none;
+	font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+#canvas {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+#canvas:focus {
+	outline: none;
+}
+
+#status {
+	position: fixed;
+	inset: 0;
+	background: radial-gradient(circle at 50% 42%, #0c2b48 0%, #02121e 72%, #000810 100%);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 18px;
+	visibility: hidden;
+	z-index: 10;
+}
+
+#status-title {
+	font-size: clamp(20px, 3.2vw, 34px);
+	font-weight: 800;
+	letter-spacing: 0.04em;
+	color: #fff2a8;
+	text-shadow: 0 3px 0 #3f2200, 0 6px 18px rgba(0, 0, 0, 0.7);
+	text-align: center;
+	padding: 0 20px;
+}
+
+#status-sub {
+	font-size: 14px;
+	color: #b7d8f7;
+	opacity: 0.9;
+}
+
+#bar-wrap {
+	width: min(460px, 78vw);
+	height: 22px;
+	background: #1a2d18;
+	border: 3px solid #6b4319;
+	border-radius: 14px;
+	box-shadow: inset 0 2px 6px rgba(0,0,0,0.7), 0 4px 14px rgba(0,0,0,0.5);
+	overflow: hidden;
+	display: none;
+}
+
+#bar-fill {
+	width: 6%;
+	height: 100%;
+	background: linear-gradient(180deg, #b5f452 0%, #68c91a 52%, #3f9100 100%);
+	border-radius: 10px;
+	transition: width 0.14s ease-out;
+}
+
+#status-notice {
+	display: none;
+	max-width: 560px;
+	background: #3d1620;
+	border: 2px solid #c94b5e;
+	border-radius: 12px;
+	color: #ffe3e8;
+	line-height: 1.45;
+	margin: 0 2rem;
+	padding: 1rem 1.25rem;
+	text-align: center;
+}
+		</style>
+		
+	</head>
+	<body>
+		<canvas id="canvas">
+			Your browser does not support WebGL2 / HTML5 Canvas.
+		</canvas>
+
+		<noscript>
+			Please enable JavaScript to play Plants vs. Zombies: The Online Garden.
+		</noscript>
+
+		<div id="status">
+			<div id="status-title">Plants vs. Zombies: The Online Garden</div>
+			<div id="bar-wrap"><div id="bar-fill"></div></div>
+			<div id="status-sub">Loading WebAssembly Engine...</div>
+			<div id="status-notice"></div>
+		</div>
+
+		<script>
+// Synchronous binary XHR helper for on-demand PvZ 2 RSG packet streaming from ./web_data/
+window.__pvzSyncFetch = function(url) {
+	try {
+		var xhr = new XMLHttpRequest();
+		xhr.open('GET', url, false);
+		xhr.overrideMimeType('text/plain; charset=x-user-defined');
+		xhr.send(null);
+		if (xhr.status >= 200 && xhr.status < 300) {
+			var txt = xhr.responseText || '';
+			var n = txt.length;
+			var arr = new Uint8Array(n);
+			for (var i = 0; i < n; i++) arr[i] = txt.charCodeAt(i) & 0xff;
+			return arr;
+		}
+	} catch (e) {
+		console.warn('[PvZ2Web]', url, e);
+	}
+	return new Uint8Array(0);
+};
+		</script>
+		<script src="index.js"></script>
+		<script>
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":27885368,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_THREADS_ENABLED = false;
+const engine = new Engine(GODOT_CONFIG);
+
+(function () {
+	const statusOverlay = document.getElementById('status');
+	const barWrap = document.getElementById('bar-wrap');
+	const barFill = document.getElementById('bar-fill');
+	const statusSub = document.getElementById('status-sub');
+	const statusNotice = document.getElementById('status-notice');
+
+	let initializing = true;
+	let statusMode = '';
+
+	function setStatusMode(mode) {
+		if (statusMode === mode || !initializing) return;
+		if (mode === 'hidden') {
+			statusOverlay.remove();
+			initializing = false;
+			return;
+		}
+		statusOverlay.style.visibility = 'visible';
+		barWrap.style.display = mode === 'progress' ? 'block' : 'none';
+		statusSub.style.display = mode === 'progress' ? 'block' : 'none';
+		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
+		statusMode = mode;
+	}
+
+	function setStatusNotice(text) {
+		while (statusNotice.lastChild) statusNotice.removeChild(statusNotice.lastChild);
+		text.split('\n').forEach((line) => {
+			statusNotice.appendChild(document.createTextNode(line));
+			statusNotice.appendChild(document.createElement('br'));
+		});
+	}
+
+	function displayFailureNotice(err) {
+		console.error(err);
+		setStatusNotice(err instanceof Error ? err.message : (typeof err === 'string' ? err : 'An unknown error occurred.'));
+		setStatusMode('notice');
+		initializing = false;
+	}
+
+	const missing = Engine.getMissingFeatures({ threads: GODOT_THREADS_ENABLED });
+	if (missing.length !== 0) {
+		displayFailureNotice('Missing required browser features:\n' + missing.join('\n'));
+	} else {
+		setStatusMode('progress');
+		engine.startGame({
+			'onProgress': function (current, total) {
+				if (current > 0 && total > 0) {
+					const pct = Math.min(100, Math.round((current / total) * 100));
+					barFill.style.width = Math.max(6, pct) + '%';
+					statusSub.textContent = 'Loading Engine... ' + pct + '%';
+				}
+			},
+		}).then(() => {
+			setStatusMode('hidden');
+		}, displayFailureNotice);
+	}
+}());
+		</script>
+	</body>
+</html>
+

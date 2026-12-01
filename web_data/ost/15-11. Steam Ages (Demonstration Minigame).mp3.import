@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cr52qw8q47cwl"
+path="res://.godot/imported/15-11. Steam Ages (Demonstration Minigame).mp3-528bc372cb88e850c3b53d4ca8e2a425.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/15-11. Steam Ages (Demonstration Minigame).mp3"
+dest_files=["res://.godot/imported/15-11. Steam Ages (Demonstration Minigame).mp3-528bc372cb88e850c3b53d4ca8e2a425.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

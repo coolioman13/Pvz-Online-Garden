@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b5hckolr7n2vh"
+path="res://.godot/imported/12-03. Neon Mixtape Tour (Pop Jam).mp3-44aa0e37c41101f7ea6412935563d296.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/12-03. Neon Mixtape Tour (Pop Jam).mp3"
+dest_files=["res://.godot/imported/12-03. Neon Mixtape Tour (Pop Jam).mp3-44aa0e37c41101f7ea6412935563d296.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://brrnbfbq1xwju"
+path="res://.godot/imported/11-07. Lost City (Reward).mp3-208f0b2cba11ea2f32598582951e5210.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/11-07. Lost City (Reward).mp3"
+dest_files=["res://.godot/imported/11-07. Lost City (Reward).mp3-208f0b2cba11ea2f32598582951e5210.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

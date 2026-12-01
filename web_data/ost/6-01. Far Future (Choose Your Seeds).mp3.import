@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://rn87x12ncjh"
+path="res://.godot/imported/6-01. Far Future (Choose Your Seeds).mp3-8956dc23bc0de2e48cd07f0a20c54c3b.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/6-01. Far Future (Choose Your Seeds).mp3"
+dest_files=["res://.godot/imported/6-01. Far Future (Choose Your Seeds).mp3-8956dc23bc0de2e48cd07f0a20c54c3b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

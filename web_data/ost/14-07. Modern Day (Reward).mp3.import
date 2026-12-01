@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cc0ebu74wrs3e"
+path="res://.godot/imported/14-07. Modern Day (Reward).mp3-78923b74ccea2bca2e3e91480ee543ff.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/14-07. Modern Day (Reward).mp3"
+dest_files=["res://.godot/imported/14-07. Modern Day (Reward).mp3-78923b74ccea2bca2e3e91480ee543ff.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

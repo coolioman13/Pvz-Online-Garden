@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dq3vba7em1ekl"
+path="res://.godot/imported/24-07. PVP Battle (Old Version).mp3-316424a925388d61eaf80685063723f0.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/24-07. PVP Battle (Old Version).mp3"
+dest_files=["res://.godot/imported/24-07. PVP Battle (Old Version).mp3-316424a925388d61eaf80685063723f0.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://duu6vcrl21i6f"
+path="res://.godot/imported/8-08. Big Wave Beach (The Zombies Ate Your Brains!).mp3-bb6c2b39858230097a524faa9f677c39.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/8-08. Big Wave Beach (The Zombies Ate Your Brains!).mp3"
+dest_files=["res://.godot/imported/8-08. Big Wave Beach (The Zombies Ate Your Brains!).mp3-bb6c2b39858230097a524faa9f677c39.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

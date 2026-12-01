@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://de7l72tq6rq5m"
+path="res://.godot/imported/12-10. Neon Mixtape Tour (Reward).mp3-32f5b0ba1068648ed2bdb64560d769dc.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/12-10. Neon Mixtape Tour (Reward).mp3"
+dest_files=["res://.godot/imported/12-10. Neon Mixtape Tour (Reward).mp3-32f5b0ba1068648ed2bdb64560d769dc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

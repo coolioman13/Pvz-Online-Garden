@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://be3jwhxb41bty"
+path="res://.godot/imported/23-14. Kongfu World Boss Theme.mp3-df75d6d750657f7adc25a1f4941a5527.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/23-14. Kongfu World Boss Theme.mp3"
+dest_files=["res://.godot/imported/23-14. Kongfu World Boss Theme.mp3-df75d6d750657f7adc25a1f4941a5527.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

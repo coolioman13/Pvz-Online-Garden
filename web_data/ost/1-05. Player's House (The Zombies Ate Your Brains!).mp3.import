@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://coejmsucrdcjl"
+path="res://.godot/imported/1-05. Player's House (The Zombies Ate Your Brains!).mp3-a10db8cad1cb3ae5ccb445a158b75641.mp3str"
+
+[deps]
+
+source_file="res://web_export/web_data/ost/1-05. Player's House (The Zombies Ate Your Brains!).mp3"
+dest_files=["res://.godot/imported/1-05. Player's House (The Zombies Ate Your Brains!).mp3-a10db8cad1cb3ae5ccb445a158b75641.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
