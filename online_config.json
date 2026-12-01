@@ -1,6 +1,6 @@
 {
-  "api_url": "https://server-pvz-online-garden.onrender.com/",
-  "ws_url": "https://server-pvz-online-garden.onrender.com/",
+  "api_url": "https://server-pvz-online-garden.onrender.com",
+  "ws_url": "wss://://onrender.com",
   "web_data_url": "web_data",
   "public_mqtt_brokers": [
     "wss://broker.emqx.io:8084/mqtt",
